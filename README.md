@@ -1,16 +1,79 @@
-## Hi there 👋
+# 👋 Hola, soy Michael Peñaloza
 
-<!--
-**MaikEpz/MaikEpz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Ingeniero en Ciencias de la Computación enfocado en el desarrollo de aplicaciones móviles y sistemas backend escalables.
 
-Here are some ideas to get you started:
+Me especializo en construir soluciones que conectan interfaces modernas con lógica de negocio sólida mediante APIs y arquitecturas bien estructuradas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Sobre mí
+
+- Experiencia en desarrollo backend con **Spring Boot**
+- Construcción de **APIs REST**
+- Desarrollo de interfaces modernas con **React**
+- Enfoque en mantenibilidad y escalabilidad
+- Interés en soluciones reales orientadas a producto
+
+---
+
+## 🛠️ Stack Tecnológico
+
+**Frontend**
+- React
+- Angular
+- Astro
+- Tailwind CSS
+- JavaScript / TypeScript
+
+**Backend**
+- Java
+- Spring Boot
+- APIs REST
+
+**Bases de datos**
+- MySQL
+- PostgreSQL
+
+**Otros**
+- Python
+- Git & GitHub
+
+---
+
+## 📂 Proyectos Destacados
+
+🔹 Aplicaciones Fullstack con integración **React + Django**
+
+🔹 Soluciones de generación de contenido con **Python e IA**
+
+🔹 Desarrollo de aplicaciones web con **TypeScript**
+
+🔹 Experiencia en desarrollo backend para aplicaciones móviles
+
+---
+
+## 🎯 Enfoque Profesional
+
+Me interesa participar en proyectos donde pueda aportar en:
+
+- Desarrollo backend
+- Construcción de APIs
+- Aplicaciones móviles
+- Sistemas escalables
+
+---
+
+## 🌎 Actualmente
+
+Abierto a oportunidades profesionales en:
+
+- Desarrollo Backend
+- Desarrollo Mobile
+- Proyectos Fullstack
+
+---
+
+## 📫 Contacto
+
+📍 Cuenca, Ecuador  
+🔗 [LinkedIn](https://linkedin.com/in/michael-peñaloza)
